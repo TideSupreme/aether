@@ -1,0 +1,1 @@
+Demo-grade TideCloak integration with useful primitives, but not production-ready because core pages lack server-side auth, DPoP/Forseti enforcement is not proven, and global client-bundle integrity is absent.

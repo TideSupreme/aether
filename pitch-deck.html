@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aether — Pitch Deck</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+    body { margin:0; font-family: 'Inter', system-ui, sans-serif; background:#FAF8F5; color:#111; }
+    .slide { width:1280px; height:720px; padding:60px 80px; box-sizing:border-box; background:#FAF8F5; position:relative; page-break-after:always; }
+    .slide h1 { font-size:56px; line-height:1.0; margin:0 0 20px; font-weight:700; letter-spacing:-2.5px; }
+    .slide p { font-size:22px; line-height:1.45; color:#555; max-width:780px; }
+    .accent { color:#C5A26F; }
+    .nav { position:absolute; bottom:40px; right:80px; font-size:13px; color:#999; }
+    .card { background:white; border-radius:16px; padding:32px; border:1px solid #EDEAE3; }
+    .stat { font-size:42px; font-weight:700; }
+    .brand { font-size:28px; font-weight:700; letter-spacing:-1px; }
+  </style>
+</head>
+<body>
+  <!-- Slide 1: Hook -->
+  <div class="slide">
+    <div style="margin-top:120px">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:40px">
+        <div style="width:56px;height:56px;background:#0A0A0A;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#C5A26F;font-size:32px;font-weight:700">A</div>
+        <span class="brand">Aether</span>
+      </div>
+      <h1>Hypercars.<br>Allocated fairly.<br>Proven on-chain.</h1>
+      <p>The first allocation system where merit is proven anonymously and the winner is chosen by math, not dealers.</p>
+    </div>
+    <div class="nav">01 / 07</div>
+  </div>
+
+  <!-- Slide 2: Problem -->
+  <div class="slide">
+    <h1 style="margin-top:80px">The allocation game is rigged.<br>And everyone knows it.</h1>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:60px">
+      <div class="card">
+        <div style="font-size:15px;color:#C5A26F;font-weight:600">THE RITUAL</div>
+        <p style="font-size:18px;margin-top:16px">Years of “building a relationship” with Ferrari, Lamborghini or Porsche dealers — only to watch the slot quietly go to the client who spent more last quarter.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:15px;color:#C5A26F;font-weight:600">THE BLACK MARKET</div>
+        <p style="font-size:18px;margin-top:16px">Because someone has to be trusted to keep the list, verify eligibility, and choose winners, a secondary market in allocations flourishes.</p>
+      </div>
+    </div>
+    <div class="nav">02 / 07</div>
+  </div>
+
+  <!-- Slide 3: Solution -->
+  <div class="slide">
+    <h1 style="margin-top:60px">We built Aether.<br>The dealer-free hypercar lottery.</h1>
+    <div style="margin-top:50px;display:flex;gap:30px">
+      <div class="card" style="flex:1">
+        <div style="font-size:48px;margin-bottom:20px">🔒</div>
+        <div style="font-weight:600;font-size:21px">Anonymous Merit Proof</div>
+        <p style="font-size:16px">Applicants encrypt qualification data (VIN history, service records, no-flip attestation) under their own TideCloak identity.</p>
+      </div>
+      <div class="card" style="flex:1">
+        <div style="font-size:48px;margin-bottom:20px">🎲</div>
+        <div style="font-weight:600;font-size:21px">Tamper-Proof Random Draw</div>
+        <p style="font-size:16px">A Forseti-enforced contract executes a collectively generated random outcome. Even the manufacturer cannot influence it after close.</p>
+      </div>
+    </div>
+    <div class="nav">03 / 07</div>
+  </div>
+
+  <!-- Slide 4: Why TideCloak -->
+  <div class="slide">
+    <h1 style="margin-top:40px">Why TideCloak is the only way this works.</h1>
+    <div style="margin-top:40px" class="card">
+      <p style="font-size:21px;line-height:1.5">Without TideCloak, someone must hold the keys, run the lottery, or verify the list. That trusted middleman is exactly where corruption lives today.</p>
+      <div style="margin-top:40px;font-size:17px;line-height:1.6;color:#333">
+        • doEncrypt → server physically cannot read who applied<br>
+        • Forseti contract → outcome is policy-bound and publicly verifiable<br>
+        • DPoP-bound tokens → sessions cannot be replayed or stolen<br>
+        <span style="color:#C5A26F;font-weight:600">No custodian. No single point of failure. The math replaces the trust.</span>
+      </div>
+    </div>
+    <div class="nav">04 / 07</div>
+  </div>
+
+  <!-- Slide 5: App Screenshot 1 -->
+  <div class="slide" style="background:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column">
+    <div style="width:100%;max-width:980px">
+      <div style="margin-bottom:20px;font-size:13px;color:#C5A26F;letter-spacing:1px">LIVE APP — LOGIN</div>
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='980' height='520'%3E%3Crect width='980' height='520' fill='%23FAF8F5'/%3E%3Ctext x='490' y='140' text-anchor='middle' fill='%230A0A0A' font-size='48' font-weight='700'%3EHypercars.%3Ctspan x='490' y='200'%3EAllocated fairly.%3C/tspan%3E%3C/text%3E%3Ctext x='490' y='300' text-anchor='middle' fill='%236B6B6B' font-size='22'%3EAnonymous merit verification. Tamper-proof random selection.%3C/text%3E%3Crect x='340' y='360' width='300' height='56' rx='12' fill='%230A0A0A'/%3E%3Ctext x='490' y='395' text-anchor='middle' fill='white' font-size='18' font-weight='600'%3EContinue with Tide%3C/text%3E%3C/svg%3E" style="width:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,0.12)">
+    </div>
+    <div class="nav">05 / 07</div>
+  </div>
+
+  <!-- Slide 6: App Screenshot 2 -->
+  <div class="slide" style="background:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column">
+    <div style="width:100%;max-width:980px">
+      <div style="margin-bottom:20px;font-size:13px;color:#C5A26F;letter-spacing:1px">LIVE APP — APPLY</div>
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='980' height='520'%3E%3Crect width='980' height='520' fill='%23FAF8F5'/%3E%3Ctext x='80' y='80' fill='%230A0A0A' font-size='32' font-weight='700'%3ESubmit Encrypted Application%3C/text%3E%3Crect x='80' y='120' width='820' height='60' rx='10' fill='white' stroke='%23D8D4CB'/%3E%3Ctext x='100' y='158' fill='%236B6B6B' font-size='17'%3EZFF80AMA4J0234567%3C/text%3E%3Crect x='80' y='200' width='820' height='60' rx='10' fill='white' stroke='%23D8D4CB'/%3E%3Ctext x='100' y='238' fill='%236B6B6B' font-size='17'%3EFerrari 812 GTS%3C/text%3E%3Crect x='80' y='360' width='820' height='70' rx='12' fill='%230A0A0A'/%3E%3Ctext x='490' y='405' text-anchor='middle' fill='white' font-size='19' font-weight='600'%3EEncrypt %26amp; Submit Application%3C/text%3E%3C/svg%3E" style="width:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,0.12)">
+    </div>
+    <div class="nav">06 / 07</div>
+  </div>
+
+  <!-- Slide 7: Vision -->
+  <div class="slide">
+    <h1 style="margin-top:120px">Only TideCloak makes a hypercar<br>allocation you can mathematically prove was fair.</h1>
+    <p style="margin-top:30px">This is for the buyers who have been passed over for years.<br>For the manufacturers tired of resentment and lawsuits.<br>For regulators who demand proof the process was clean.</p>
+    <div class="nav">07 / 07</div>
+  </div>
+</body>
+</html>

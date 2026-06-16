@@ -1,0 +1,1 @@
+Highest severity: core business pages (`/home`, `/apply`, `/my-apps`, `/draws`) are not server-side protected; middleware only covers `/protected`.
